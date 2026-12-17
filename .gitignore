@@ -1,0 +1,23 @@
+
+# Python environment
+venv/
+.env
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Private assessment datasets
+data/*.csv
+
+# Trained model binaries
+models/*.cbm
+
+# Generated prediction files
+validation_predictions.csv
+outputs/december_chart_inputs.csv
+
+# Temporary files
+*.log
+.DS_Store
